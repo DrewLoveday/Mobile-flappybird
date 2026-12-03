@@ -144,6 +144,6 @@ public class GameManager : MonoBehaviour
     {
         if (gameState != GameState.Playing) return;
 
-        currentScore++;
+        CurrentScore++;
     }
 }
