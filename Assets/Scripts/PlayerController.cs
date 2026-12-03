@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -66,6 +67,8 @@ public class PlayerController : MonoBehaviour
 
         rb.linearVelocity = new Vector2(rb.linearVelocity.x, 0f);
         rb.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
+
+        AudioManager.Instance.Fly();
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
@@ -74,7 +77,16 @@ public class PlayerController : MonoBehaviour
 
         if (!collision.collider.CompareTag("Obstacle")) return;
 
+        AudioManager.Instance.Hit();
+        StartCoroutine(DieSoundDelay());
+
         GameManager.Instance.GameOver();
+    }
+
+    IEnumerator DieSoundDelay()
+    {
+        yield return new WaitForSeconds(0.3f);
+        AudioManager.Instance.Die();
     }
 
     public void ResetPlayer()
