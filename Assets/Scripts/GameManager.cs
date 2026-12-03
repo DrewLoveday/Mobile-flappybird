@@ -41,7 +41,6 @@ public class GameManager : MonoBehaviour
         get => currentScore;
         set
         {
-            print (value);
             currentScore = value;
             score.text = currentScore.ToString();
         }
