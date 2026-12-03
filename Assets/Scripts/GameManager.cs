@@ -20,10 +20,13 @@ public class GameManager : MonoBehaviour
     [SerializeField] private TMP_Text gameOverScore;
     [SerializeField] private TMP_Text gameOverBestScore;
 
+    [Header("References")]
+    [SerializeField] private PlayerController playerController;
+
     private const string BEST_SCORE_KEY = "BestScore";
 
     private GameState gameState = GameState.Home;
-    private GameState GameState => gameState;
+    public GameState GameState => gameState;
 
     private int currentScore;
     public int CurrentScore
@@ -76,6 +79,13 @@ public class GameManager : MonoBehaviour
         gameOverPanel.SetActive(false);
         gameReadyPanal.SetActive(true);
         score.gameObject.SetActive(true);
+
+        ResetGame();
+    }
+
+    private void ResetGame()
+    {
+        playerController.ResetPlayer();
     }
 
     public void GamePlay()
