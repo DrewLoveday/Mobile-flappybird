@@ -3,14 +3,14 @@
 
 A complete replication of the game Flappy Bird, Built within Unity using c#. This project focuses on responsive 2D physics, game state management, world generation and clean object-oriented design.
 
-# preview
+# Preview
 
 https://github.com/user-attachments/assets/8f842f3a-4694-452d-b0a4-603b6a58a9c3
 
 ## Key Technical Features
 
 * **2D physics and Input Handling**: Gravity scaling with Unity's in built Rigidbody2D system for consistency of movement across varying frame rates.
-* **procedural Obstacles**: Automated Obstacle spawner with randomized vertical gaps, and timed cleanup to enhance efficiency and reduce clog up of unnecessary objects.
+* **Procedural Obstacles**: Automated Obstacle spawner with randomized vertical gaps, and timed cleanup to enhance efficiency and reduce clog up of unnecessary objects.
 * **Game state and UI**: Through the use of "Enums" Game states are easily transferable, prioritizing efficiency on gameplay and smoothness between layers.
 
 ## Tech
@@ -23,7 +23,7 @@ https://github.com/user-attachments/assets/8f842f3a-4694-452d-b0a4-603b6a58a9c3
 ## Project scripts and structure
 
 * **Audio Manager**: Handles Audio Systems for when functions are triggered, specified audio selection is fixated here.
-* **Canvas Controller**: Altars UI to fit specified phone resolution to fit all phones.
+* **Canvas Controller**: Alters UI to fit specified phone resolution to fit all phones.
 * **Game Manager**: Handles the connection between all scripts with the majority of references between the game and scripts. 
 * **Game State**: Which game state the player is in.
 * **Ground Scroller**: Creates the illusion of the ground moving when the pipes pass.
