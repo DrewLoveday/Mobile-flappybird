@@ -15,7 +15,7 @@ https://github.com/user-attachments/assets/8f842f3a-4694-452d-b0a4-603b6a58a9c3
 
 ## Tech
 
-* **Engine**: Unity 6.
+* **Engine**: Unity 6.3 LTS (6000.3.13f1).
 * **Language**: c#.
 * **Version Control**: Git & GitHub.
 * **Platform**: Mobile.
