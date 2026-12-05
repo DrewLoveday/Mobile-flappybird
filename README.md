@@ -1,6 +1,11 @@
+
 # Flappy Bird Replica (Unity & C#)
 
 A complete replication of the game Flappy Bird, Built within Unity using c#. This project focuses on responsive 2D physics, game state management, world generation and clean object-oriented design.
+
+# preview
+
+https://github.com/user-attachments/assets/8f842f3a-4694-452d-b0a4-603b6a58a9c3
 
 ## Key Technical Features
 
@@ -35,3 +40,4 @@ A complete replication of the game Flappy Bird, Built within Unity using c#. Thi
 3. Open Assets - Scenes - MainScene.unity.
 4. Make sure the application is set to Android. (*going into Build profiles and setting it to Android*)
 5. Click play in the editor.
+
